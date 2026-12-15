@@ -36,9 +36,6 @@ stages:
           buildOperation: 'ExecuteBuildSpec'
           target: 'Linux x64'
           buildSpec: 'Modules'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
 
         - projectLocation: 'Source\Modules.lvproj'
           buildOperation: 'ExecuteBuildSpec'
@@ -52,9 +49,6 @@ stages:
           buildOperation: 'ExecuteBuildSpec'
           target: 'Linux x64'
           buildSpec: 'NI ECAT Remote IO'
-          exclusions:
-            - version: '2027'
-              bitness: '64bit'
 
       releaseVersion: '27.0.0'
       buildOutputLocation: 'Built'
